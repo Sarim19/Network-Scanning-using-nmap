@@ -12,3 +12,10 @@ Nmap (Network Mapper) is an industry-standard, open-source utility used to disco
 -  kali linux
 -  nmap install in kali
 -  target system (metasploitable2)
+
+## Practical Tasks
+
+## step1 :- perform host discovery(ping sweep)
+**nmap -sn (target ip)**
+<img width="723" height="336" alt="host-discovery" src="https://github.com/user-attachments/assets/7cce9923-bbfd-403f-81f2-405b4e515685" />
+
